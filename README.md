@@ -10,26 +10,29 @@ My C language practice, algorithms, and solutions to Harvard's CS50 exercises.
   * `hello.c` — Basic input/output program in C.
   * `mario.c` — Console pyramid generator using nested loops.
   * `cash.c` — Greedy algorithm for calculating the minimum number of coins for change.
-## Как скомпилировать и запустить
 
-Для запуска программ понадобится любой компилятор языка C (например, `gcc` или `clang`).
+## How to Compile and Run
 
-1. Откройте терминал и перейдите в папку с нужным файлом:
+To run these programs, you will need a C compiler (such as `gcc` or `clang`).
+
+1. Open your terminal and navigate to the problem set folder:
    ```bash
    cd problem-set-1
    ```
 
-2. Скомпилируйте программу (на примере `cash.c`):
+2. Compile the program (using `cash.c` as an example):
    ```bash
    gcc cash.c -o cash
    ```
 
-3. Запустите скомпилированный файл:
-   * **На Linux / macOS:**
+3. Run the compiled executable:
+   * **On Linux / macOS:**
      ```bash
      ./cash
      ```
-   * **На Windows:**
+   * **On Windows:**
      ```bash
      cash.exe
      ```
+
+
