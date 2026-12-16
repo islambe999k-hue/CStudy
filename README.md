@@ -3,6 +3,7 @@
 ![C](https://shields.io)
 ![CS50](https://shields.io)
 
+
 My C language practice, algorithms, and solutions to Harvard's CS50 exercises.
 
 ## 📂 Folder Structure
