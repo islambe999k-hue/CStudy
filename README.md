@@ -32,7 +32,7 @@ To run these programs, you will need a C compiler (such as `gcc` or `clang`).
      ```
    * **On Windows:**
      ```bash
-     cash.exe
+     .\cash.exe
      ```
 
 
